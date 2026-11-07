@@ -30,4 +30,4 @@ ht-degree: 0%
 
 オンデマンドウェビナーは、イベントに登録され、参加しなかったリードを獲得し、絞り込みますが、録画を見ることでイベントに関連する情報を得たいと考えます。
 
->[!VIDEO](https://video.tv.adobe.com/v/3436552/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3506199/?captions=jpn&learn=on)
